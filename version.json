@@ -1,0 +1,10 @@
+{
+ "version": "0.40.1",
+ "datei": "versionen/rosentau-0.40.1.zip",
+ "sha256": "3bc22130f1d584f8a06b846b2f749e560b109f606e760f43fc22610e77e3489d",
+ "wordpress": "6.5",
+ "php": "8.0",
+ "neu": [
+  "Update-Knopf: Neue Versionen erscheinen in WordPress und lassen sich mit einem Tipp installieren."
+ ]
+}
