@@ -1,10 +1,11 @@
 {
- "version": "0.40.1",
- "datei": "versionen/rosentau-0.40.1.zip",
- "sha256": "3bc22130f1d584f8a06b846b2f749e560b109f606e760f43fc22610e77e3489d",
+ "version": "0.41.0",
+ "datei": "versionen/rosentau-0.41.0.zip",
+ "sha256": "e67124457fde7b91135fb2cf9d5040ef4ddb096c3e6bc85a446e1b3f0b4d1b3a",
  "wordpress": "6.5",
  "php": "8.0",
  "neu": [
-  "Update-Knopf: Neue Versionen erscheinen in WordPress und lassen sich mit einem Tipp installieren."
+  "Abstände: Alle Blöcke und die Fusszeile sind auf jeder Seite sauber getrennt, auch nach dem Bearbeiten.",
+  "Kontaktformular: Die Felder bleiben auf dem Handy im Block."
  ]
 }
