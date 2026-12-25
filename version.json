@@ -1,11 +1,12 @@
 {
- "version": "0.41.0",
- "datei": "versionen/rosentau-0.41.0.zip",
- "sha256": "e67124457fde7b91135fb2cf9d5040ef4ddb096c3e6bc85a446e1b3f0b4d1b3a",
+ "version": "0.42.0",
+ "datei": "versionen/rosentau-0.42.0.zip",
+ "sha256": "1e83e074f31d8df9bbb9f1df7120adfac8aaeafcd37de417e38798395bd0d611",
  "wordpress": "6.5",
  "php": "8.0",
  "neu": [
-  "Abstände: Alle Blöcke und die Fusszeile sind auf jeder Seite sauber getrennt, auch nach dem Bearbeiten.",
-  "Kontaktformular: Die Felder bleiben auf dem Handy im Block."
+  "Zivildienst: Alle Beiträge der Kategorie «Zivildienst» stehen mit Filmen und Bildern direkt auf der Seite, neu auch im Menü unter «Stellen».",
+  "Kontaktformular: Die Textfelder sind deutlich grösser.",
+  "Spenden: Vier Bereichslinien laufen rund um den Block, der Text bleibt innerhalb."
  ]
 }
