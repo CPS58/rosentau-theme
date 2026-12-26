@@ -1,14 +1,16 @@
 {
- "version": "0.42.90",
- "datei": "versionen/rosentau-0.42.90.zip",
- "sha256": "0e5915df2e4e5a7c157b98e3b1cd867d587bf35d031c6ce1d02ec46507c5e3a6",
+ "version": "0.42.92",
+ "datei": "versionen/rosentau-0.42.92.zip",
+ "sha256": "c6fcb5d5a41a776034c4b59ee813fd7aa25c7bd455840d6dc266939336835cf4",
  "wordpress": "6.5",
  "php": "8.0",
  "neu": [
   "Vorabversion zu 0.43.0: zum Anschauen und Prüfen. Passt alles, folgt dieselbe Version als 0.43.0.",
+  "Beitragsbild: Unter dem Bild im Editor steht, wie es im Beitrag, auf «Aktuelles» und auf der Startseite aussieht. Bilder vergleichen, Ausschnitt wählen, ganzes Bild zeigen.",
   "Galerien: Die Bilder von Villa, Magnolia und Viva sind zurück. Alle Galerien sehen gleich aus, auch bei den Mitarbeiter*innen.",
   "Lange Texte am Handy: Anfang und Knopf «Mehr lesen», im Editor pro Block wählbar, in «Rosentau pflegen» ganz ausschaltbar.",
-  "Startseite: Willkommen, vier Häuser, freie Plätze mit Knopf «Platz anfragen», Spenden, Aktuelles.",
+  "Startseite: Willkommen, Zitat, vier Häuser, freie Plätze mit Knopf «Platz anfragen», Spenden, Aktuelles.",
+  "Aktuelles: Filtern nach Haus und Kategorie funktioniert und geht über alle Beiträge.",
   "Feinschliff: «Aktuelles» statt «Blog», kürzerer Flyer-Knopf am Handy."
  ]
 }
