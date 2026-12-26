@@ -1,7 +1,7 @@
 {
- "version": "0.42.92",
- "datei": "versionen/rosentau-0.42.92.zip",
- "sha256": "c6fcb5d5a41a776034c4b59ee813fd7aa25c7bd455840d6dc266939336835cf4",
+ "version": "0.42.93",
+ "datei": "versionen/rosentau-0.42.93.zip",
+ "sha256": "ebe55c71de1fb1ee76cd52891cbc817af0a6dd64590f05957a2ef6a4adf704b2",
  "wordpress": "6.5",
  "php": "8.0",
  "neu": [
