@@ -1,7 +1,7 @@
 {
- "version": "0.42.93",
- "datei": "versionen/rosentau-0.42.93.zip",
- "sha256": "ebe55c71de1fb1ee76cd52891cbc817af0a6dd64590f05957a2ef6a4adf704b2",
+ "version": "0.42.94",
+ "datei": "versionen/rosentau-0.42.94.zip",
+ "sha256": "598ad8e3529b195f25b2f76e3706b1e9b2e64b91cdf8de97cc8122bc8c45b919",
  "wordpress": "6.5",
  "php": "8.0",
  "neu": [
@@ -10,7 +10,8 @@
   "Galerien: Die Bilder von Villa, Magnolia und Viva sind zurück. Alle Galerien sehen gleich aus, auch bei den Mitarbeiter*innen.",
   "Lange Texte am Handy: Anfang und Knopf «Mehr lesen», im Editor pro Block wählbar, in «Rosentau pflegen» ganz ausschaltbar.",
   "Startseite: Willkommen, Zitat, vier Häuser, freie Plätze mit Knopf «Platz anfragen», Spenden, Aktuelles.",
-  "Aktuelles: Filtern nach Haus und Kategorie funktioniert und geht über alle Beiträge.",
+  "Aktuelles: Filtern nach Haus und Kategorie geht über alle Beiträge und wechselt ruhig, ohne die Seite neu zu laden.",
+  "Kopfzeile: Die Bewegung schaltet ein kleines, ruhiges Symbol statt des Schalters mit Text.",
   "Feinschliff: «Aktuelles» statt «Blog», kürzerer Flyer-Knopf am Handy."
  ]
 }
